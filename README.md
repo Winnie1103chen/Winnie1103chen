@@ -10,20 +10,22 @@ I'm a Data Analyst with 4+ years of experience building dashboards, analyzing bu
 
 ## 💼 Tech Stack
 
-- SQL Server
-- Databricks SQL
+### Analytics & BI
 - Power BI
 - DAX
 - Power Query
+- Excel (Pivot Tables, XLOOKUP, Advanced Formulas)
+
+### Data & SQL
+- SQL Server
+- Databricks SQL
+- Data Modeling
+- ETL / Data Transformation
+
+### Data Preparation
 - Alteryx
-- Excel
-
-Currently Learning
-
-- Python
-- Data Engineering
-- Lakehouse Architecture
-
+- Data Cleaning
+- Data Validation
 ---
 
 ## 🚀 Featured Projects

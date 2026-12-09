@@ -1,16 +1,74 @@
-## Hi there 👋
+# Hi, I'm Winnie Chen 👋
 
-<!--
-**Winnie1103chen/Winnie1103chen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Business Intelligence
 
-Here are some ideas to get you started:
+I'm a Data Analyst with 4+ years of experience building dashboards, analyzing business performance, and transforming data into actionable insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Plano, Texas
+
+---
+
+## 💼 Tech Stack
+
+- SQL Server
+- Databricks SQL
+- Power BI
+- DAX
+- Power Query
+- Alteryx
+- Excel
+
+Currently Learning
+
+- Python
+- Data Engineering
+- Lakehouse Architecture
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 Retail Sales Performance Dashboard
+
+Power BI dashboard analyzing:
+
+- Monthly Sales Trend
+- Regional Performance
+- Customer Segmentation
+- Product Performance
+
+**Tools**
+
+Power BI • DAX • Power Query
+
+---
+
+### 🗄 SQL Business Analysis *(In Progress)*
+
+Business analysis using SQL.
+
+Topics:
+
+- CTE
+- Window Functions
+- Aggregation
+- Business KPIs
+
+---
+
+### ☁ Databricks ETL Pipeline *(Coming Soon)*
+
+Building a Bronze → Silver → Gold Lakehouse architecture.
+
+---
+
+## 🎯 2027 Goals
+
+- Build 6 analytics portfolio projects
+- Master Python for data analytics
+- Strengthen SQL and Databricks skills
+- Learn modern data engineering concepts
+
+---
+
+Thanks for visiting my profile!

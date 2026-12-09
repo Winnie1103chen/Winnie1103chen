@@ -13,6 +13,7 @@ I'm a Data Analyst with 4+ years of experience building dashboards, analyzing bu
 ### Analytics & BI
 - Power BI
 - DAX
+- Tableau 
 - Power Query
 - Excel (Pivot Tables, XLOOKUP, Advanced Formulas)
 
